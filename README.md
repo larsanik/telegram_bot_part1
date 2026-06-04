@@ -1,3 +1,6 @@
+# Этот проект был перенесен из GitLab на GitHub. В первой части разработки учились работать с GitLab.
+
+
 # telegram-bot-collection-of-quotes
 # Для старта работы необходимо скопировать файл settings/.envs/.env.local.template в файл settings/.envs/.env и заполнить его своими данными.
 
